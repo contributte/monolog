@@ -108,6 +108,9 @@ monolog:
         toTracy: true   # enabled by default, log Monolog messages to Tracy
 ```
 
+> [!NOTE]
+> The Tracy extension has to be registered before the Monolog extension, otherwise the logs are not bridged.
+
 > [!TIP]
 > For remote storage of Tracy bluescreens, consider using [mangoweb-backend/monolog-tracy-handler](https://github.com/mangoweb-backend/monolog-tracy-handler).
 
