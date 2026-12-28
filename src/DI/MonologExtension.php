@@ -112,7 +112,7 @@ class MonologExtension extends CompilerExtension
 		$config = $this->config;
 		$initialize = $class->getMethod('initialize');
 
-		if ($config->hook->fromTracy && class_exists(Debugger::class) && $builder->hasDefinition('tracy.logger')) {
+		if ($builder->hasDefinition($this->prefix('psrToTracyLazyAdapter'))) {
 			$initialize->addBody('$this->getService("tracy.logger");'); // Create original Tracy\Logger service to prevent psrToTracyLazyAdapter contain itself - workaround for Tracy\ILogger service created statically
 			$initialize->addBody(Debugger::class . '::setLogger($this->getService(?));', [$this->prefix('psrToTracyLazyAdapter')]);
 		}

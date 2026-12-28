@@ -47,6 +47,7 @@ class LoggerHolder
 	{
 		self::$loggerServiceName = $loggerServiceName;
 		self::$container = $container;
+		self::$instSelf = null;
 	}
 
 	public function getLogger(): LoggerInterface
