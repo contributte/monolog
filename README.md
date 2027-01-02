@@ -2,7 +2,7 @@
 
 <p align=center>
   <a href="https://github.com/contributte/monolog/actions"><img src="https://badgen.net/github/checks/contributte/monolog/master?cache=300"></a>
-  <a href="https://coveralls.io/r/contributte/monolog"><img src="https://badgen.net/coveralls/c/github/contributte/monolog?cache=300"></a>
+  <a href="https://codecov.io/gh/contributte/monolog"><img src="https://badgen.net/codecov/c/github/contributte/monolog"></a>
   <a href="https://packagist.org/packages/contributte/monolog"><img src="https://badgen.net/packagist/dm/contributte/monolog"></a>
   <a href="https://packagist.org/packages/contributte/monolog"><img src="https://badgen.net/packagist/v/contributte/monolog"></a>
 </p>
